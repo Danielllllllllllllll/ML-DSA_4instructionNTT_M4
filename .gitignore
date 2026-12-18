@@ -1,0 +1,19 @@
+*.o
+*.bin
+*.elf
+*.a
+*.d
+testvectors/
+benchmarks/
+__pycache__/
+bin/
+bin-host/
+elf/
+obj/
+obj-host/
+mupq.log*
+compile_commands.json
+.vscode
+
+# temporary copies of implementations
+crypto_sign/*/*_fix/
